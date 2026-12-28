@@ -13,7 +13,7 @@ resource "helm_release" "cilium" {
   name       = "cilium"
   chart      = "cilium"
   repository = "https://helm.cilium.io/"
-  version    = "1.19.6"
+  version    = "1.20.5"
   namespace  = "kube-system"
 
   values = [
